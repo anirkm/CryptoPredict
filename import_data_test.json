@@ -1,0 +1,436 @@
+{
+  "users": [
+    {
+      "id": 500,
+      "email": "bestRoi@example.com",
+      "username": "bestRoi",
+      "password": "password123"
+    },
+    {
+      "id": 501,
+      "email": "bestProfit@example.com",
+      "username": "bestProfit",
+      "password": "password123"
+    },
+    {
+      "id": 502,
+      "email": "user502@example.com",
+      "username": "trader502",
+      "password": "password123"
+    },
+    {
+      "id": 503,
+      "email": "user503@example.com",
+      "username": "trader503",
+      "password": "password123"
+    },
+    {
+      "id": 504,
+      "email": "user504@example.com",
+      "username": "trader504",
+      "password": "password123"
+    },
+    {
+      "id": 505,
+      "email": "user505@example.com",
+      "username": "trader505",
+      "password": "password123"
+    },
+    {
+      "id": 506,
+      "email": "user506@example.com",
+      "username": "trader506",
+      "password": "password123"
+    },
+    {
+      "id": 507,
+      "email": "user507@example.com",
+      "username": "trader507",
+      "password": "password123"
+    },
+    {
+      "id": 508,
+      "email": "user508@example.com",
+      "username": "trader508",
+      "password": "password123"
+    },
+    {
+      "id": 509,
+      "email": "user509@example.com",
+      "username": "trader509",
+      "password": "password123"
+    },
+    {
+      "id": 510,
+      "email": "user510@example.com",
+      "username": "trader510",
+      "password": "password123"
+    },
+    {
+      "id": 511,
+      "email": "user511@example.com",
+      "username": "trader511",
+      "password": "password123"
+    },
+    {
+      "id": 512,
+      "email": "user512@example.com",
+      "username": "trader512",
+      "password": "password123"
+    },
+    {
+      "id": 513,
+      "email": "user513@example.com",
+      "username": "trader513",
+      "password": "password123"
+    },
+    {
+      "id": 514,
+      "email": "user514@example.com",
+      "username": "trader514",
+      "password": "password123"
+    },
+    {
+      "id": 515,
+      "email": "user515@example.com",
+      "username": "trader515",
+      "password": "password123"
+    },
+    {
+      "id": 516,
+      "email": "user516@example.com",
+      "username": "trader516",
+      "password": "password123"
+    },
+    {
+      "id": 517,
+      "email": "user517@example.com",
+      "username": "trader517",
+      "password": "password123"
+    },
+    {
+      "id": 518,
+      "email": "user518@example.com",
+      "username": "trader518",
+      "password": "password123"
+    },
+    {
+      "id": 519,
+      "email": "user519@example.com",
+      "username": "trader519",
+      "password": "password123"
+    },
+    {
+      "id": 520,
+      "email": "user520@example.com",
+      "username": "trader520",
+      "password": "password123"
+    },
+    {
+      "id": 521,
+      "email": "user521@example.com",
+      "username": "trader521",
+      "password": "password123"
+    },
+    {
+      "id": 522,
+      "email": "user522@example.com",
+      "username": "trader522",
+      "password": "password123"
+    },
+    {
+      "id": 523,
+      "email": "user523@example.com",
+      "username": "trader523",
+      "password": "password123"
+    },
+    {
+      "id": 524,
+      "email": "user524@example.com",
+      "username": "trader524",
+      "password": "password123"
+    }
+  ],
+  "trades": [
+    {
+      "user_id": 500,
+      "crypto_id": 2,
+      "type": "buy",
+      "amount": 10,
+      "price": 1
+    },
+    {
+      "user_id": 500,
+      "crypto_id": 2,
+      "type": "sell",
+      "amount": 10,
+      "price": 1000
+    },
+    {
+      "user_id": 501,
+      "crypto_id": 3,
+      "type": "buy",
+      "amount": 10,
+      "price": 1
+    },
+    {
+      "user_id": 501,
+      "crypto_id": 3,
+      "type": "sell",
+      "amount": 10,
+      "price": 10000
+    },
+    {
+      "user_id": 502,
+      "crypto_id": 4,
+      "type": "buy",
+      "amount": 5,
+      "price": 50
+    },
+    {
+      "user_id": 502,
+      "crypto_id": 4,
+      "type": "sell",
+      "amount": 5,
+      "price": 55
+    },
+    {
+      "user_id": 503,
+      "crypto_id": 5,
+      "type": "buy",
+      "amount": 2,
+      "price": 100
+    },
+    {
+      "user_id": 505,
+      "crypto_id": 6,
+      "type": "buy",
+      "amount": 1,
+      "price": 500
+    },
+    {
+      "user_id": 505,
+      "crypto_id": 6,
+      "type": "sell",
+      "amount": 1,
+      "price": 520
+    },
+    {
+      "user_id": 505,
+      "crypto_id": 7,
+      "type": "buy",
+      "amount": 3,
+      "price": 200
+    },
+    {
+      "user_id": 506,
+      "crypto_id": 8,
+      "type": "buy",
+      "amount": 4,
+      "price": 75
+    },
+    {
+      "user_id": 507,
+      "crypto_id": 9,
+      "type": "buy",
+      "amount": 2,
+      "price": 300
+    },
+    {
+      "user_id": 507,
+      "crypto_id": 9,
+      "type": "sell",
+      "amount": 2,
+      "price": 320
+    },
+    {
+      "user_id": 507,
+      "crypto_id": 10,
+      "type": "buy",
+      "amount": 5,
+      "price": 20
+    },
+    {
+      "user_id": 507,
+      "crypto_id": 10,
+      "type": "sell",
+      "amount": 5,
+      "price": 22
+    },
+    {
+      "user_id": 509,
+      "crypto_id": 11,
+      "type": "buy",
+      "amount": 1.5,
+      "price": 150
+    },
+    {
+      "user_id": 509,
+      "crypto_id": 11,
+      "type": "sell",
+      "amount": 1.5,
+      "price": 160
+    },
+    {
+      "user_id": 510,
+      "crypto_id": 12,
+      "type": "buy",
+      "amount": 3,
+      "price": 75
+    },
+    {
+      "user_id": 510,
+      "crypto_id": 12,
+      "type": "sell",
+      "amount": 3,
+      "price": 80
+    },
+    {
+      "user_id": 511,
+      "crypto_id": 13,
+      "type": "buy",
+      "amount": 2.5,
+      "price": 90
+    },
+    {
+      "user_id": 512,
+      "crypto_id": 14,
+      "type": "buy",
+      "amount": 1,
+      "price": 100
+    },
+    {
+      "user_id": 512,
+      "crypto_id": 14,
+      "type": "sell",
+      "amount": 1,
+      "price": 110
+    },
+    {
+      "user_id": 512,
+      "crypto_id": 15,
+      "type": "buy",
+      "amount": 4,
+      "price": 25
+    },
+    {
+      "user_id": 514,
+      "crypto_id": 16,
+      "type": "sell",
+      "amount": 3,
+      "price": 40
+    },
+    {
+      "user_id": 515,
+      "crypto_id": 17,
+      "type": "buy",
+      "amount": 2,
+      "price": 60
+    },
+    {
+      "user_id": 515,
+      "crypto_id": 17,
+      "type": "sell",
+      "amount": 2,
+      "price": 65
+    },
+    {
+      "user_id": 516,
+      "crypto_id": 18,
+      "type": "buy",
+      "amount": 1.2,
+      "price": 300
+    },
+    {
+      "user_id": 517,
+      "crypto_id": 19,
+      "type": "buy",
+      "amount": 10,
+      "price": 5
+    },
+    {
+      "user_id": 517,
+      "crypto_id": 19,
+      "type": "sell",
+      "amount": 10,
+      "price": 6
+    },
+    {
+      "user_id": 517,
+      "crypto_id": 20,
+      "type": "buy",
+      "amount": 7,
+      "price": 8
+    },
+    {
+      "user_id": 517,
+      "crypto_id": 20,
+      "type": "sell",
+      "amount": 7,
+      "price": 9
+    },
+    {
+      "user_id": 518,
+      "crypto_id": 2,
+      "type": "buy",
+      "amount": 3,
+      "price": 400
+    },
+    {
+      "user_id": 518,
+      "crypto_id": 2,
+      "type": "sell",
+      "amount": 3,
+      "price": 410
+    },
+    {
+      "user_id": 520,
+      "crypto_id": 3,
+      "type": "buy",
+      "amount": 4,
+      "price": 220
+    },
+    {
+      "user_id": 521,
+      "crypto_id": 4,
+      "type": "sell",
+      "amount": 2,
+      "price": 33
+    },
+    {
+      "user_id": 521,
+      "crypto_id": 4,
+      "type": "buy",
+      "amount": 2,
+      "price": 30
+    },
+    {
+      "user_id": 522,
+      "crypto_id": 5,
+      "type": "buy",
+      "amount": 3.3,
+      "price": 70
+    },
+    {
+      "user_id": 522,
+      "crypto_id": 5,
+      "type": "sell",
+      "amount": 3.3,
+      "price": 75
+    },
+    {
+      "user_id": 522,
+      "crypto_id": 6,
+      "type": "buy",
+      "amount": 1,
+      "price": 500
+    },
+    {
+      "user_id": 524,
+      "crypto_id": 7,
+      "type": "sell",
+      "amount": 2.2,
+      "price": 110
+    }
+  ]
+}
